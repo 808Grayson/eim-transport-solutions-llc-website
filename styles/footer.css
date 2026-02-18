@@ -1,0 +1,38 @@
+footer {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column; /* Stacks items vertically */
+    align-items: center;    /* Centers items horizontally */
+    text-align: center;
+    border-top: 4px solid #d32f2f; /* Brand accent bar */
+}
+
+/* Contact Info Container */
+.info {
+    display: flex;
+    flex-direction: column; /* Mail on top of Phone */
+    gap: 10px;              /* Small gap between mail and phone */
+    margin-bottom: 30px;    /* THE GAP: Space between info and business name */
+}
+
+.info a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.info a:hover {
+    color: #d32f2f;
+}
+
+/* Business Name / Copyright Styling */
+.business-name p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #888888;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}

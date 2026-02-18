@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+/* Main Navigation Container */
+nav {
+    display: flex;               /* Align children in a row */
+    align-items: center;         /* Center items vertically */
+    justify-content: flex-end;   /* Push links to the right */
+    background-color: #333;      /* Dark background */
+    padding: 10px 20px;          /* Internal spacing */
+    position: sticky;            /* Keep at the top of the page */
+    top: 0;
+    z-index: 1000;               /* Ensure it stays above other content */
+}
+
+/* Company Title Styling */
+.title {
+    color: red;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-right: auto;          /* Pushes all links to the far right */
+}
+
+/* Individual Link Styling */
+nav a {
+    color: white;
+    text-decoration: none;       /* Remove underline */
+    padding: 10px 15px;          /* Clickable area */
+    transition: background 0.3s; /* Smooth hover effect */
+}
+
+/* Hover effect for links */
+nav a:hover {
+    background-color: #555;
+    border-radius: 4px;
+}

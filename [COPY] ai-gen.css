@@ -1,0 +1,307 @@
+/* Base Theme & Typography */
+:root {
+    --primary-blue: #0a2342;
+    --accent-gold: #f4d03f; /* Professional safety gold */
+    --road-grey: #2c3e50;
+    --white: #ffffff;
+    --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    color: var(--road-grey);
+    background-color: #f9f9f9;
+    overflow-x: hidden;
+}
+
+/* Navigation - "The Dashboard" */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background: var(--primary-blue);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+nav .title {
+    color: var(--white);
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    margin-left: 2rem;
+    font-weight: 500;
+    position: relative;
+    transition: var(--transition);
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: var(--accent-gold);
+    transition: var(--transition);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Landing Page - "Full Throttle" */
+.section-landing-page {
+    height: 90vh;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #1a1a1a 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    overflow: hidden;
+}
+
+.landing-page-title {
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    animation: driveInLeft 1.2s ease-out;
+}
+
+.landing-page-subtitle {
+    font-size: 1.5rem;
+    color: var(--accent-gold);
+    max-width: 700px;
+    animation: driveInRight 1.2s ease-out;
+}
+
+.section-landing-page img {
+    margin-top: 3rem;
+    max-width: 600px;
+    filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+    transition: transform 0.6s ease;
+}
+
+.section-landing-page:hover img {
+    transform: scale(1.05) translateX(30px); /* Simulates driving forward */
+}
+
+/* About Us - "The Heavy Haul" */
+.section-about-us {
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.section-about-us img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 20px 20px 0px var(--accent-gold);
+    transition: var(--transition);
+}
+
+.section-about-us img:hover {
+    transform: translate(-10px, -10px);
+    box-shadow: 30px 30px 0px var(--primary-blue);
+}
+
+.section-about-us .title {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-blue);
+    border-left: 8px solid var(--accent-gold);
+    padding-left: 1.5rem;
+    text-transform: uppercase;
+}
+
+.section-about-us p{
+    text-indent: 40px;
+}
+/* Services - "The Fleet" */
+.section-services {
+    background: #ececec;
+    padding: 100px 5%;
+    text-align: center;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 3rem;
+}
+
+.section-services .card-title {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-blue);
+    border-left: 8px solid var(--accent-gold);
+    padding-left: 1.5rem;
+    text-transform: uppercase;
+}
+
+.section-services .card-desc{
+    padding: 0 1.5rem 2rem 1.5rem; 
+    
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.card {
+    background: var(--white);
+    width: 350px;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: var(--transition);
+    border-bottom: 5px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+    border-bottom: 5px solid var(--accent-gold);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+/* Contact Section - "The Terminal" */
+.section-contact {
+    background: linear-gradient(rgba(10, 35, 66, 0.85), rgba(10, 35, 66, 0.85)), 
+                url('https://images.unsplash.com');
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 100px 5%;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-container {
+    background: var(--white);
+    max-width: 850px;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+}
+
+.contact-header {
+    background: var(--accent-gold);
+    padding: 2.5rem;
+    text-align: center;
+    color: var(--primary-blue);
+}
+
+.contact-header h2 {
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.trucking-form {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.trucking-form input, 
+.trucking-form select, 
+.trucking-form textarea {
+    padding: 15px;
+    border: 2px solid #eee;
+    border-radius: 6px;
+    background: #fdfdfd;
+    transition: var(--transition);
+}
+
+.trucking-form input:focus {
+    border-color: var(--accent-gold);
+    outline: none;
+}
+
+.ship-btn {
+    background: var(--primary-blue);
+    color: var(--white);
+    padding: 20px;
+    border: none;
+    font-weight: 800;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.ship-btn:hover {
+    background: var(--accent-gold);
+    color: var(--primary-blue);
+    transform: skewX(-5deg); /* Professional aggressive look */
+}
+
+/* Footer - "Logbook" */
+footer {
+    background: var(--primary-blue);
+    color: var(--white);
+    padding: 4rem 5%;
+    text-align: center;
+}
+
+footer .info a {
+    color: var(--accent-gold);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* Animations */
+@keyframes driveInLeft {
+    from { opacity: 0; transform: translateX(-150px) skewX(20deg); }
+    to { opacity: 1; transform: translateX(0) skewX(0); }
+}
+
+@keyframes driveInRight {
+    from { opacity: 0; transform: translateX(150px) skewX(-20deg); }
+    to { opacity: 1; transform: translateX(0) skewX(0); }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .section-about-us { grid-template-columns: 1fr; }
+    .landing-page-title { font-size: 2.5rem; }
+    .input-group { grid-template-columns: 1fr; }
+}

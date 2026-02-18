@@ -1,0 +1,55 @@
+.section-about-us {
+    display: flex;
+    align-items: center;
+    gap: 50px;           /* Space between image and text */
+    padding: 80px 10%;   /* Large padding for a premium feel */
+    background-color: #f9f9f9;
+}
+
+/* 1. Style the Image */
+.section-about-us img {
+    flex: 1;             /* Takes up half the width */
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px; /* Rounded corners for modern look */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* 2. Style the Content Container */
+.section-about-us .content-wrapper {
+    flex: 1.2;           /* Gives text slightly more room than image */
+}
+
+/* 3. Style the Title */
+.section-about-us .title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 20px;
+    border-left: 5px solid #d32f2f; /* Red accent bar */
+    padding-left: 20px;
+}
+
+/* 4. Style the Text */
+.about-company-desc p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* 5. Mobile Responsiveness */
+@media (max-width: 768px) {
+    .section-about-us {
+        flex-direction: column; /* Stack image on top of text */
+        padding: 40px 5%;
+        text-align: center;
+    }
+    
+    .section-about-us .title {
+        border-left: none;
+        border-bottom: 3px solid #d32f2f;
+        padding-left: 0;
+        padding-bottom: 10px;
+    }
+}
